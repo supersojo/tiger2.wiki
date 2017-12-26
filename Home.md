@@ -1,1 +1,2 @@
-Welcome to the tiger2 wiki!
+# 单词解析
+# 语法解析
